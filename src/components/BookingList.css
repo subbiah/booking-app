@@ -1,0 +1,23 @@
+.list-card {
+  background: #1c223a;
+  border: 1px solid #2d3760;
+  border-radius: 10px;
+  padding: 20px;
+}
+.list-title {
+  margin-bottom: 12px;
+  font-size: 20px;
+  color: #6ea8ff;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.list-item {
+  padding: 8px 10px;
+  border-bottom: 1px solid #2d3760;
+}
+.list-item:last-child {
+  border-bottom: none;
+}
